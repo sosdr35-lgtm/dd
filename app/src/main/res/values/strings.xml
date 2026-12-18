@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">HandVision</string>
+    <string name="acc_desc">يسمح للتطبيق بتنفيذ السحب والنقر والرجوع والرئيسية بناءً على إشارات يدك أمام الكاميرا.</string>
+</resources>
